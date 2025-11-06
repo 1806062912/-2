@@ -1,0 +1,26 @@
+import math
+
+# --- Функція 1 ---
+def calc_tan3a(alpha):
+    """Обчислює z = tan(3α)"""
+    return math.tan(3 * alpha)
+
+# --- Функція 2 ---
+def power(x, n):
+    """Обчислює x^n за допомогою циклу"""
+    result = 1
+    for i in range(n):
+        result *= x
+    return result
+
+# --- Основна частина програми ---
+# 1) Обчислення tan(3α)
+alpha = float(input("Введіть значення α (у радіанах): "))
+z = calc_tan3a(alpha)
+print(f"z = tan(3α) = {z:.4f}")
+
+# 2) Обчислення x^n
+x = float(input("Введіть значення x: "))
+n = int(input("Введіть значення n (ціле число): "))
+Z = power(x, n)
+print(f"Z = x^n = {Z}")
